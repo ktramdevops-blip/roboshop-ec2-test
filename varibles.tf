@@ -1,5 +1,5 @@
 variable "project" {
-default = "mongodb" 
+default = "roboshop" 
 }
 
 variable "environment" {
@@ -7,7 +7,7 @@ variable "environment" {
   
 }
 
-variable "copmponent" {
+variable "component" {
 
   default = "poc"
 }
